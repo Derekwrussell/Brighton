@@ -1,0 +1,19 @@
+<svg width="620" height="150" viewBox="0 0 620 150" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Brighton</title>
+  <desc id="desc">Brighton logo with layered slate-blue process icon and bold wordmark.</desc>
+  <g transform="translate(26 18)">
+    <path d="M70 0L140 27L70 54L0 27L70 0Z" fill="#6F8197"/>
+    <path d="M70 35L140 62L70 89L0 62L70 35Z" fill="#D5D7DA"/>
+    <path d="M70 70L140 97L70 124L0 97L70 70Z" fill="#51677F"/>
+    <path d="M70 0L140 27L70 54L0 27L70 0Z" fill="url(#shine)" opacity=".3"/>
+    <path d="M94 40L155 17" stroke="#51677F" stroke-width="4" stroke-linecap="round"/>
+    <path d="M92 75L153 52" stroke="#6F8197" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="205" y="94" fill="#060606" font-family="Montserrat, Avenir Next, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="4">BRIGHTON</text>
+  <defs>
+    <linearGradient id="shine" x1="18" y1="6" x2="129" y2="49" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Brighton Workflow Automation</title>
+    <meta
+      name="description"
+      content="Brighton builds workflow automations that connect your tools, cut manual work, and keep your team moving."
+    />
+    <link rel="stylesheet" href="styles.css?v=14" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Brighton Workflow Automation home">
+        <img src="assets/brighton-logo-final-transparent.png" alt="Brighton" />
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#packages">Packages</a>
+        <a href="#process">Process</a>
+        <a href="#outcomes">Outcomes</a>
+        <a class="nav-cta" href="#contact">Start</a>
+      </nav>
+
+      <!-- Hamburger (mobile only) -->
+      <button class="nav-hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Mobile menu overlay -->
+      <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+        <a href="#services">Services</a>
+        <a href="#packages">Packages</a>
+        <a href="#process">Process</a>
+        <a href="#outcomes">Outcomes</a>
+        <a class="nav-cta" href="#contact">Start</a>
+      </div>
+    </header>
+
+    <main id="top">
+
+      <!-- HERO -->
+      <section class="hero" aria-labelledby="hero-title">
+        <canvas id="workflow-canvas" aria-hidden="true"></canvas>
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <img class="hero-logo" src="assets/brighton-logo-final-transparent.png" alt="Brighton" />
+            <p class="eyebrow">Workflow automation for growing teams</p>
+            <h1 id="hero-title">Stop doing by hand<br>what should run itself.</h1>
+            <p class="hero-text">We connect your tools and automate the steps that slow your team down.</p>
+            <div class="hero-actions" aria-label="Primary actions">
+              <a class="button button-primary" href="#contact">Book a workflow review</a>
+              <a class="button button-secondary" href="#packages">See packages</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PREVIEW -->
+      <section class="section preview-section" aria-label="Workflow automation preview">
+        <div class="preview-copy" data-animate>
+          <div class="section-kicker">Live preview</div>
+          <h2>One new lead. Zero manual steps.</h2>
+          <p>Brighton links the tools you already use, so a new lead is captured, updated, and routed before anyone has to ask what happened.</p>
+        </div>
+        <div class="hero-panel preview-panel" data-animate data-delay="140">
+          <div class="status-row">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Live</span>
+          </div>
+          <div class="flow-stack">
+            <div class="flow-card" data-step="0">
+              <span>Lead captured</span>
+              <strong>12 sec</strong>
+            </div>
+            <div class="flow-line" data-line="0"></div>
+            <div class="flow-card" data-step="1">
+              <span>CRM updated</span>
+              <strong>Auto</strong>
+            </div>
+            <div class="flow-line" data-line="1"></div>
+            <div class="flow-card" data-step="2">
+              <span>Team notified</span>
+              <strong>Ready</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHAT WE DO -->
+      <section class="section intro" aria-label="Company overview">
+        <div class="section-kicker" data-animate>What we do</div>
+        <h2 data-animate data-delay="60">Automation that fits the way you already work.</h2>
+
+        <!-- Papers-to-folder animation widget (aria-hidden — purely decorative) -->
+        <div class="wfa-stage" aria-hidden="true">
+
+          <!-- Folder icon -->
+          <svg class="wfa-folder" viewBox="0 0 20 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- tab at top-left -->
+            <path d="M0 4V2a1 1 0 0 1 1-1h5.5l2 3H0z" fill="#51677F"/>
+            <!-- body -->
+            <rect x="0" y="4" width="20" height="10" rx="1" fill="#6F8197"/>
+            <!-- top rim stripe for depth -->
+            <rect x="0" y="4" width="20" height="3" rx="0" fill="#51677F" opacity="0.35"/>
+          </svg>
+
+          <!-- Paper 1 — light, scatters up-left -->
+          <svg class="wfa-paper wfa-p1" viewBox="0 0 10 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1 0h5.5L10 3.5V12H1z" fill="#8FA5B8"/>
+            <path d="M6.5 0L10 3.5H6.5z" fill="#A8BBC8"/>
+            <rect x="2.5" y="5" width="4.5" height="1" rx="0.5" fill="rgba(255,255,255,0.5)"/>
+            <rect x="2.5" y="7.5" width="3.5" height="1" rx="0.5" fill="rgba(255,255,255,0.35)"/>
+          </svg>
+
+          <!-- Paper 2 — mid, scatters up-right -->
+          <svg class="wfa-paper wfa-p2" viewBox="0 0 10 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1 0h5.5L10 3.5V12H1z" fill="#6F8197"/>
+            <path d="M6.5 0L10 3.5H6.5z" fill="#8FA5B8"/>
+            <rect x="2.5" y="5" width="4.5" height="1" rx="0.5" fill="rgba(255,255,255,0.5)"/>
+            <rect x="2.5" y="7.5" width="3.5" height="1" rx="0.5" fill="rgba(255,255,255,0.35)"/>
+          </svg>
+
+          <!-- Paper 3 — dark, scatters right -->
+          <svg class="wfa-paper wfa-p3" viewBox="0 0 10 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1 0h5.5L10 3.5V12H1z" fill="#51677F"/>
+            <path d="M6.5 0L10 3.5H6.5z" fill="#6F8197"/>
+            <rect x="2.5" y="5" width="4.5" height="1" rx="0.5" fill="rgba(255,255,255,0.5)"/>
+            <rect x="2.5" y="7.5" width="3.5" height="1" rx="0.5" fill="rgba(255,255,255,0.35)"/>
+          </svg>
+
+        </div>
+
+        <p data-animate data-delay="120">Brighton finds the busy work inside your operations and replaces it with reliable workflows, no complicated setup, no constant maintenance.</p>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="section services" id="services" aria-labelledby="services-title">
+        <div class="section-heading" data-animate>
+          <div>
+            <div class="section-kicker">Services</div>
+            <h2 id="services-title">Built around real operations</h2>
+          </div>
+          <p>From first audit to full rollout, workflows that are easy to maintain from day one.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card" data-animate data-delay="0">
+            <span class="icon">01</span>
+            <h3>Workflow Mapping</h3>
+            <p>Find where time is leaking across your team.</p>
+          </article>
+          <article class="service-card" data-animate data-delay="90">
+            <span class="icon">02</span>
+            <h3>System Integration</h3>
+            <p>Connect CRM, forms, email, and project tools into one clean flow.</p>
+          </article>
+          <article class="service-card" data-animate data-delay="180">
+            <span class="icon">03</span>
+            <h3>Automated Handoffs</h3>
+            <p>Route tasks, approvals, and alerts to the right people automatically.</p>
+          </article>
+          <article class="service-card" data-animate data-delay="270">
+            <span class="icon">04</span>
+            <h3>Reporting & Visibility</h3>
+            <p>Turn scattered updates into dashboards leaders can act on.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- PACKAGES -->
+      <section class="section packages" id="packages" aria-labelledby="packages-title">
+        <div class="section-heading" data-animate>
+          <div>
+            <div class="section-kicker">Packages</div>
+            <h2 id="packages-title">Ready-made automation for daily growth</h2>
+          </div>
+          <p>Agents that gather useful information and turn it into daily actions for your team.</p>
+        </div>
+        <div class="package-grid">
+          <article class="package-card" data-animate data-delay="0">
+            <div class="pkg-anim pkg-anim--email" aria-hidden="true">
+              <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect class="pka-env" x="14" y="46" width="52" height="26" rx="2" fill="#6f8197"/>
+                <path class="pka-flap-c" d="M14 46L40 62L66 46Z" fill="#51677f"/>
+                <path class="pka-flap-o" d="M14 46L40 30L66 46Z" fill="#8fa5b8" opacity="0.55"/>
+                <g class="pka-person">
+                  <circle cx="22" cy="11" r="3.5" fill="#51677f"/>
+                  <path d="M15 20Q15 15 22 15Q29 15 29 20Z" fill="#51677f"/>
+                </g>
+                <g class="pka-bell">
+                  <circle cx="22" cy="23" r="1.3" fill="#51677f"/>
+                  <path d="M22 24.5C19.7 24.5 18 26.2 18 28.5V31L16.5 33H27.5L26 31V28.5C26 26.2 24.3 24.5 22 24.5Z" fill="#51677f"/>
+                  <path d="M20.5 33C20.5 33.8 21.2 34.4 22 34.4S23.5 33.8 23.5 33" fill="#51677f"/>
+                </g>
+                <g class="pka-check">
+                  <circle cx="22" cy="46" r="6.5" fill="rgba(81,103,127,0.1)" stroke="#51677f" stroke-width="1.5"/>
+                  <path d="M18.5 46L21.5 49L25.5 42" stroke="#51677f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <g class="pka-labels">
+                  <rect x="31" y="9" width="18" height="4" rx="2" fill="#8fa5b8"/>
+                  <rect x="31" y="26.5" width="22" height="4" rx="2" fill="#8fa5b8"/>
+                  <rect x="31" y="43.5" width="20" height="4" rx="2" fill="#8fa5b8"/>
+                </g>
+              </svg>
+            </div>
+            <div class="package-topline">Daily Operations</div>
+            <h3>Daily Email Intelligence</h3>
+            <p>A morning brief with new leads, reminders, and the next best actions for your day.</p>
+            <ul>
+              <li>Morning business brief</li>
+              <li>Lead and opportunity alerts</li>
+              <li>Follow-up reminders</li>
+            </ul>
+          </article>
+          <article class="package-card featured" data-animate data-delay="110">
+            <div class="pkg-anim pkg-anim--social" aria-hidden="true">
+              <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g class="pka-phone">
+                  <rect x="28" y="50" width="24" height="28" rx="4" fill="rgba(81,103,127,0.1)" stroke="#51677f" stroke-width="1.5"/>
+                  <rect x="32" y="54" width="16" height="12" rx="1" fill="#8fa5b8" opacity="0.5"/>
+                  <circle cx="40" cy="72" r="2" fill="#51677f" opacity="0.4"/>
+                </g>
+                <g class="pka-img-icon">
+                  <rect x="4" y="16" width="18" height="14" rx="2" fill="rgba(81,103,127,0.1)" stroke="#51677f" stroke-width="1.4"/>
+                  <path d="M4 26L9 21L13 24L16 22L22 26" stroke="#51677f" stroke-width="1.2" stroke-linejoin="round"/>
+                  <circle cx="8" cy="20" r="1.5" fill="#51677f" opacity="0.6"/>
+                </g>
+                <g class="pka-txt-icon">
+                  <rect x="31" y="13" width="18" height="3.5" rx="1.75" fill="#51677f"/>
+                  <rect x="31" y="20" width="13" height="3.5" rx="1.75" fill="#51677f" opacity="0.65"/>
+                </g>
+                <g class="pka-hash-icon">
+                  <line x1="56" y1="14" x2="54" y2="26" stroke="#51677f" stroke-width="2" stroke-linecap="round"/>
+                  <line x1="62" y1="14" x2="60" y2="26" stroke="#51677f" stroke-width="2" stroke-linecap="round"/>
+                  <line x1="52" y1="18" x2="64" y2="18" stroke="#51677f" stroke-width="2" stroke-linecap="round"/>
+                  <line x1="51" y1="22" x2="63" y2="22" stroke="#51677f" stroke-width="2" stroke-linecap="round"/>
+                </g>
+                <g class="pka-chart-base">
+                  <line x1="2" y1="76" x2="34" y2="76" stroke="#51677f" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+                </g>
+                <rect class="pka-bar1" x="4" y="68" width="8" height="8" rx="1" fill="#6f8197"/>
+                <rect class="pka-bar2" x="14" y="62" width="8" height="14" rx="1" fill="#6f8197"/>
+                <rect class="pka-bar3" x="24" y="54" width="8" height="22" rx="1" fill="#51677f"/>
+              </svg>
+            </div>
+            <div class="package-topline">Most Popular</div>
+            <h3>Social Media Support</h3>
+            <p>Daily content ideas and posting reminders so your business stays visible without extra effort.</p>
+            <ul>
+              <li>Daily post ideas</li>
+              <li>Trend and topic gathering</li>
+              <li>Weekly performance notes</li>
+            </ul>
+          </article>
+          <article class="package-card" data-animate data-delay="220">
+            <div class="pkg-anim pkg-anim--biz" aria-hidden="true">
+              <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle class="pka-hub" cx="40" cy="42" r="5" fill="#51677f"/>
+                <circle class="pka-hub-ring" cx="40" cy="42" r="9" stroke="#6f8197" stroke-width="1" opacity="0.4"/>
+                <line class="pka-line1" x1="22" y1="27" x2="35" y2="38" stroke="#6f8197" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="20" stroke-dashoffset="20"/>
+                <line class="pka-line2" x1="40" y1="18" x2="40" y2="33" stroke="#6f8197" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="20" stroke-dashoffset="20"/>
+                <line class="pka-line3" x1="58" y1="27" x2="45" y2="38" stroke="#6f8197" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="20" stroke-dashoffset="20"/>
+                <g class="pka-sheet">
+                  <rect x="5" y="16" width="22" height="18" rx="2" fill="rgba(81,103,127,0.1)" stroke="#51677f" stroke-width="1.5"/>
+                  <line x1="5" y1="22" x2="27" y2="22" stroke="#51677f" stroke-width="1" opacity="0.5"/>
+                  <line x1="5" y1="28" x2="27" y2="28" stroke="#51677f" stroke-width="1" opacity="0.5"/>
+                  <line x1="14" y1="16" x2="14" y2="34" stroke="#51677f" stroke-width="1" opacity="0.5"/>
+                  <line x1="20" y1="16" x2="20" y2="34" stroke="#51677f" stroke-width="1" opacity="0.5"/>
+                </g>
+                <g class="pka-contact">
+                  <rect x="28" y="3" width="24" height="16" rx="3" fill="rgba(81,103,127,0.1)" stroke="#51677f" stroke-width="1.5"/>
+                  <circle cx="36" cy="10" r="3" fill="#6f8197" opacity="0.7"/>
+                  <rect x="41" y="8" width="9" height="2.5" rx="1.25" fill="#8fa5b8"/>
+                  <rect x="41" y="12" width="6" height="2" rx="1" fill="#8fa5b8" opacity="0.7"/>
+                </g>
+                <g class="pka-task">
+                  <rect x="53" y="16" width="22" height="18" rx="2" fill="rgba(81,103,127,0.1)" stroke="#51677f" stroke-width="1.5"/>
+                  <rect x="56" y="19" width="6" height="6" rx="1" fill="none" stroke="#51677f" stroke-width="1.2"/>
+                  <path d="M57.5 22L59 23.5L61.5 20" stroke="#51677f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <rect x="65" y="20" width="7" height="2" rx="1" fill="#8fa5b8"/>
+                  <rect x="65" y="24" width="5" height="2" rx="1" fill="#8fa5b8" opacity="0.7"/>
+                </g>
+              </svg>
+            </div>
+            <div class="package-topline">Growth Systems</div>
+            <h3>Business Assist Agents</h3>
+            <p>Custom agents that gather, sort, and route the information your business runs on.</p>
+            <ul>
+              <li>Research and data gathering</li>
+              <li>CRM and spreadsheet updates</li>
+              <li>Task routing and reporting</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- PROCESS -->
+      <section class="band" id="process" aria-labelledby="process-title">
+        <div class="band-content">
+          <div class="section-kicker" data-animate>How it works</div>
+          <h2 id="process-title" data-animate data-delay="60">From messy process to dependable automation.</h2>
+          <div class="steps">
+            <div class="step" data-animate data-delay="0">
+              <span>1</span>
+              <h3>Discover</h3>
+              <p>We map how work moves today and find where time is leaking.</p>
+            </div>
+            <div class="step" data-animate data-delay="90">
+              <span>2</span>
+              <h3>Design</h3>
+              <p>We shape a workflow plan with clear triggers and owners.</p>
+            </div>
+            <div class="step" data-animate data-delay="180">
+              <span>3</span>
+              <h3>Build</h3>
+              <p>We connect tools, automate steps, and test before launch.</p>
+            </div>
+            <div class="step" data-animate data-delay="270">
+              <span>4</span>
+              <h3>Improve</h3>
+              <p>We monitor, refine, and keep the system working well.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- OUTCOMES -->
+      <section class="section outcomes" id="outcomes" aria-labelledby="outcomes-title">
+        <div data-animate>
+          <div class="section-kicker">Outcomes</div>
+          <h2 id="outcomes-title">Less chasing. Fewer <span id="glitch-errors">errors</span>.<br>More time for <span id="bounce-realwork">real work</span>.</h2>
+        </div>
+        <div class="metrics">
+          <div class="metric" data-animate data-delay="0">
+            <strong>Hours back</strong>
+            <span>Cut repetitive admin across sales, service, and operations.</span>
+          </div>
+          <div class="metric" data-animate data-delay="100">
+            <strong>Cleaner data</strong>
+            <span>Records stay consistent when information moves between systems.</span>
+          </div>
+          <div class="metric" data-animate data-delay="200">
+            <strong>Faster follow-up</strong>
+            <span>Next steps trigger automatically — nothing sits waiting unnoticed.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA / CONTACT -->
+      <section class="cta-section" id="contact" aria-labelledby="contact-title">
+        <div class="cta-copy" data-animate>
+          <div class="section-kicker">Start here</div>
+          <h2 id="contact-title">Let's automate your biggest time drain.</h2>
+          <p>Bring us one process that's too slow or too easy to forget. We'll turn it into a practical automation plan.</p>
+        </div>
+        <div class="contact-actions" aria-label="Contact Brighton Workflow Automation" data-animate data-delay="130">
+          <a
+            id="open-email-form"
+            class="button button-primary"
+            href="#email-form"
+            aria-controls="email-form"
+            aria-expanded="false"
+          >
+            Email Bryan &amp; Derek
+          </a>
+          <div class="email-list">
+            <span>Bryanwrussell@gmail.com</span>
+            <span>Derekwrussell1@gmail.com</span>
+          </div>
+        </div>
+        <div class="email-form-panel" id="email-form" aria-hidden="true">
+          <form class="email-form">
+            <div class="form-field">
+              <label for="contact-name">Name</label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Your name" required />
+            </div>
+            <div class="form-field">
+              <label for="contact-email">Email</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required />
+            </div>
+            <div class="form-field">
+              <label for="contact-company">Company</label>
+              <input id="contact-company" name="company" type="text" autocomplete="organization" placeholder="Company name" />
+            </div>
+            <div class="form-field">
+              <label for="contact-package">What can we help with?</label>
+              <select id="contact-package" name="package">
+                <option>Workflow automation review</option>
+                <option>Daily Email Intelligence</option>
+                <option>Social Media Support</option>
+                <option>Business Assist Agents</option>
+                <option value="custom">Custom</option>
+              </select>
+            </div>
+            <div class="form-field custom-package-field" id="custom-package-field" aria-hidden="true">
+              <label for="custom-package">Custom request</label>
+              <input
+                id="custom-package"
+                name="customPackage"
+                type="text"
+                placeholder="Describe what you want help with"
+              />
+            </div>
+            <div class="form-field form-field-full">
+              <label for="contact-message">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="5"
+                placeholder="Tell us what process you want to automate."
+                required
+              ></textarea>
+            </div>
+            <div class="form-submit-row">
+              <p>Opens a ready-to-send email addressed to Bryan and Derek.</p>
+              <button class="button button-primary" type="submit">Open Gmail draft</button>
+            </div>
+            <div class="mailto-fallback" id="mailto-fallback" aria-live="polite">
+              <p>Choose where to finish sending the email.</p>
+              <div class="email-choice-actions">
+                <a class="button button-secondary" id="gmail-fallback-link" href="#" target="_blank" rel="noopener">Open Gmail</a>
+                <a class="button button-secondary" id="mailto-fallback-link" href="#">Use email app</a>
+                <a class="button button-secondary" id="download-inquiry-link" href="#" download>Download file</a>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <img src="assets/brighton-logo-final-transparent.png" alt="Brighton" />
+      <span>Workflow automation for growing companies.</span>
+    </footer>
+
+    <script src="script.js?v=5"></script>
+
+    <style>
+      /* ── Glitch: "errors" ───────────────────────────────── */
+      #glitch-errors {
+        display: inline-block;
+        color: inherit;
+        transition: color 0.4s ease;
+      }
+      #glitch-errors.glitching {
+        animation: glitchMove 0.3s steps(1) forwards;
+      }
+      #glitch-errors.glitch-red {
+        color: #c0392b;
+      }
+      @keyframes glitchMove {
+        0%   { transform: translateX(0);   opacity: 1;    color: inherit; }
+        10%  { transform: translateX(3px);  opacity: 0.7;  color: #8a9baa; }
+        20%  { transform: translateX(-4px); opacity: 1;    color: #c0392b; }
+        30%  { transform: translateX(2px);  opacity: 0.5;  color: #8a9baa; }
+        40%  { transform: translateX(-3px); opacity: 1;    color: #c0392b; }
+        50%  { transform: translateX(4px);  opacity: 0.6;  color: #8a9baa; }
+        60%  { transform: translateX(-2px); opacity: 1;    color: #c0392b; }
+        70%  { transform: translateX(3px);  opacity: 0.8;  color: #8a9baa; }
+        80%  { transform: translateX(-1px); opacity: 1;    color: #c0392b; }
+        100% { transform: translateX(0);    opacity: 1;    color: #c0392b; }
+      }
+
+      /* ── Bounce: "real work" letters ───────────────────── */
+      #bounce-realwork { display: inline; white-space: nowrap; }
+      #bounce-realwork .rw-letter {
+        display: inline-block;
+      }
+      #bounce-realwork .rw-letter.bouncing {
+        animation: letterBounce 0.5s cubic-bezier(0.36, 0.07, 0.19, 0.97) forwards;
+      }
+      @keyframes letterBounce {
+        0%   { transform: translateY(0);    color: inherit; }
+        25%  { transform: translateY(-8px); color: #27ae60; }
+        55%  { transform: translateY(2px);  color: #27ae60; }
+        75%  { transform: translateY(-3px); color: #27ae60; }
+        100% { transform: translateY(0);    color: #27ae60; }
+      }
+    </style>
+
+    <script>
+      (function () {
+        /* ── Glitch "errors" ── */
+        const errEl = document.getElementById('glitch-errors');
+        function triggerGlitch() {
+          errEl.classList.remove('glitch-red', 'glitching');
+          void errEl.offsetWidth; // reflow
+          errEl.classList.add('glitching');
+          errEl.addEventListener('animationend', function handler() {
+            errEl.removeEventListener('animationend', handler);
+            errEl.classList.remove('glitching');
+            errEl.classList.add('glitch-red');
+          });
+        }
+        setTimeout(triggerGlitch, 800);
+        setInterval(triggerGlitch, 4000);
+
+        /* ── Bounce "real work" letters ── */
+        const rwEl = document.getElementById('bounce-realwork');
+        const rawText = rwEl.textContent;
+        rwEl.innerHTML = rawText.split('').map(ch =>
+          ch === ' '
+            ? ' '
+            : `<span class="rw-letter">${ch}</span>`
+        ).join('');
+        const letters = rwEl.querySelectorAll('.rw-letter');
+
+        function triggerBounce() {
+          letters.forEach((el, i) => {
+            setTimeout(() => {
+              el.classList.remove('bouncing');
+              void el.offsetWidth;
+              el.classList.add('bouncing');
+            }, i * 60);
+          });
+        }
+        setTimeout(triggerBounce, 1400);
+        setInterval(triggerBounce, 3000);
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,57 @@
+<svg width="1800" height="1050" viewBox="0 0 1800 1050" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="smallGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#51677F" stroke-opacity=".14" stroke-width="1"/>
+    </pattern>
+    <pattern id="largeGrid" width="160" height="160" patternUnits="userSpaceOnUse">
+      <path d="M160 0H0V160" stroke="#51677F" stroke-opacity=".22" stroke-width="1.5"/>
+    </pattern>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 .13"/>
+      </feComponentTransfer>
+    </filter>
+    <linearGradient id="panel" x1="190" y1="43" x2="1610" y2="1009" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity=".55"/>
+      <stop offset=".48" stop-color="#D5D7DA" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#6F8197" stop-opacity=".18"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1800" height="1050" fill="#F4F8FB"/>
+  <rect width="1800" height="1050" fill="url(#smallGrid)"/>
+  <rect width="1800" height="1050" fill="url(#largeGrid)"/>
+  <rect width="1800" height="1050" fill="url(#panel)"/>
+
+  <g stroke="#51677F" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-80 895C160 720 227 518 390 380C594 207 808 278 985 420C1147 550 1250 729 1468 642C1604 588 1712 474 1890 520" stroke-opacity=".24" stroke-width="3"/>
+    <path d="M1040 -70C954 128 908 288 842 443C756 646 639 790 560 1110" stroke-opacity=".18" stroke-width="4"/>
+    <path d="M128 1050C264 790 338 642 443 474C572 268 748 132 1075 84C1352 43 1530 104 1816 14" stroke-opacity=".16" stroke-width="2"/>
+    <path d="M1110 764H1254L1340 678H1510L1608 580H1770" stroke-opacity=".22" stroke-width="3"/>
+    <path d="M1080 324H1236L1306 394H1444L1516 466" stroke-opacity=".2" stroke-width="3"/>
+  </g>
+
+  <g fill="#51677F">
+    <circle cx="390" cy="380" r="6" opacity=".3"/>
+    <circle cx="985" cy="420" r="7" opacity=".32"/>
+    <circle cx="1468" cy="642" r="7" opacity=".28"/>
+    <circle cx="1254" cy="764" r="6" opacity=".24"/>
+    <circle cx="1340" cy="678" r="6" opacity=".24"/>
+    <circle cx="1510" cy="678" r="6" opacity=".24"/>
+    <circle cx="1608" cy="580" r="6" opacity=".24"/>
+    <circle cx="1236" cy="324" r="5" opacity=".22"/>
+    <circle cx="1306" cy="394" r="5" opacity=".22"/>
+    <circle cx="1444" cy="394" r="5" opacity=".22"/>
+    <circle cx="1516" cy="466" r="5" opacity=".22"/>
+  </g>
+
+  <g opacity=".24">
+    <path d="M1370 158L1480 200L1370 242L1260 200L1370 158Z" fill="#6F8197"/>
+    <path d="M1370 222L1480 264L1370 306L1260 264L1370 222Z" fill="#D5D7DA"/>
+    <path d="M1370 286L1480 328L1370 370L1260 328L1370 286Z" fill="#51677F"/>
+  </g>
+
+  <rect width="1800" height="1050" filter="url(#grain)" opacity=".38"/>
+</svg>

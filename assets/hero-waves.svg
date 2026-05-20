@@ -1,0 +1,19 @@
+<svg width="1800" height="1050" viewBox="0 0 1800 1050" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#51677F" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-90 500C146 362 302 718 536 578C725 465 787 204 1035 280C1218 336 1232 553 1435 522C1580 500 1678 372 1880 435" stroke-opacity=".28" stroke-width="3"/>
+    <path d="M-120 650C122 522 289 860 510 710C703 578 777 376 1006 434C1195 482 1226 662 1448 652C1606 644 1695 538 1886 588" stroke-opacity=".2" stroke-width="2.5"/>
+    <path d="M-80 365C128 242 342 486 526 370C706 257 834 98 1050 176C1206 232 1264 388 1428 366C1592 344 1660 226 1880 276" stroke-opacity=".18" stroke-width="2"/>
+    <path d="M-120 805C154 674 360 988 600 832C792 707 860 524 1080 596C1286 664 1280 812 1502 790C1658 775 1710 704 1882 756" stroke-opacity=".16" stroke-width="2"/>
+  </g>
+  <g fill="#51677F">
+    <circle cx="536" cy="578" r="7" opacity=".26"/>
+    <circle cx="1035" cy="280" r="7" opacity=".22"/>
+    <circle cx="1435" cy="522" r="7" opacity=".26"/>
+    <circle cx="510" cy="710" r="5" opacity=".18"/>
+    <circle cx="1006" cy="434" r="5" opacity=".2"/>
+    <circle cx="1448" cy="652" r="5" opacity=".18"/>
+    <circle cx="526" cy="370" r="5" opacity=".18"/>
+    <circle cx="1050" cy="176" r="5" opacity=".16"/>
+    <circle cx="1428" cy="366" r="5" opacity=".18"/>
+  </g>
+</svg>
